@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5edff">
+  <title>A Little Love for Boom</title>
+  <meta name="description" content="Um cantinho feito por fãs para celebrar Boom Tharatorn com carinho.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio"><span class="brand-mark">♥</span><span>A Little Love for Boom</span></a>
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <a href="#mural" data-i18n="navWall">Mural</a>
+      <a href="#cartas" data-i18n="navLetters">Cartas</a>
+      <a href="#projetos" data-i18n="navProjects">Projetos</a>
+      <a href="#galeria" data-i18n="navGallery">Galeria</a>
+      <a href="#sobre" data-i18n="navAbout">Sobre</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-button" id="languageToggle" type="button" aria-label="Change language">EN</button>
+      <button class="menu-button" id="menuToggle" type="button" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="eyebrow">✦ PROJETO INDEPENDENTE DE FÃS ✦</span>
+        <h1 data-i18n="heroTitle">Um pouquinho de amor<br>para o Boom</h1>
+        <p class="hero-description" data-i18n="heroText">Um cantinho delicado onde fãs do mundo todo deixam assinaturas, cartas e lembranças para Boom Tharatorn.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#mural" data-i18n="signButton">Assinar o mural</a>
+          <a class="button button-secondary" href="#cartas" data-i18n="letterButton">Escrever uma carta</a>
+        </div>
+        <p class="tiny-note" data-i18n="heroNote">Feito por fãs, com carinho e respeito.</p>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="sparkle sparkle-one">✧</div>
+        <div class="sparkle sparkle-two">✦</div>
+        <div class="photo-frame">
+          <img src="assets/boom-hero.jpg" alt="Boom Tharatorn — fotografia escolhida para a página inicial do projeto de fãs">
+        </div>
+        <span class="photo-caption" data-i18n="photoCaption">Com carinho, para Boom ♡</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <span>♡</span>
+      <p data-i18n="stripText">Pequenas mensagens podem formar uma grande demonstração de carinho.</p>
+      <span>♡</span>
+    </section>
+
+    <section class="content-section" id="mural">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="wallEyebrow">UM MURAL FEITO DE CARINHO</span>
+        <h2 data-i18n="wallTitle">Deixe sua marquinha por aqui</h2>
+        <p data-i18n="wallText">Escreva uma mensagem gentil para fazer parte deste projeto coletivo.</p>
+      </div>
+      <div class="form-card">
+        <form id="signatureForm">
+          <label for="fanName" data-i18n="nameLabel">Seu nome ou apelido</label>
+          <input id="fanName" name="name" maxlength="40" required placeholder="Como podemos te chamar?">
+          <label for="fanMessage" data-i18n="messageLabel">Sua mensagem</label>
+          <textarea id="fanMessage" name="message" maxlength="240" required placeholder="Escreva uma mensagem carinhosa..." rows="4"></textarea>
+          <button class="button button-primary" type="submit" data-i18n="sendSignature">Enviar assinatura</button>
+          <p class="form-note" data-i18n="localNotice">Prévia demonstrativa: as mensagens ficam salvas somente neste navegador. Para publicar mensagens para todos, será necessário conectar um banco de dados e moderação.</p>
+        </form>
+        <div class="message-area">
+          <h3 data-i18n="recentMessages">Mensagens neste dispositivo</h3>
+          <div id="signatureList" class="signature-list">
+            <p class="empty-state" data-i18n="emptyWall">Seu mural ainda está esperando as primeiras mensagens.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section soft-section" id="cartas">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="lettersEyebrow">PALAVRAS COM CARINHO</span>
+        <h2 data-i18n="lettersTitle">Cartas para Boom</h2>
+        <p data-i18n="lettersText">Um espaço para reunir palavras de apoio, gratidão e incentivo.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✉</div>
+        <div>
+          <h3 data-i18n="letterCardTitle">Toda mensagem tem seu valor</h3>
+          <p data-i18n="letterCardText">As cartas podem ser reunidas pelas organizadoras em uma homenagem especial. Antes de compartilhar qualquer mensagem, confirme que a pessoa autora concorda com a publicação.</p>
+          <a class="text-link" href="#mural" data-i18n="leaveMessage">Deixar uma mensagem →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="projetos">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="projectsEyebrow">JUNTOS, COM CRIATIVIDADE</span>
+        <h2 data-i18n="projectsTitle">Nossos projetos</h2>
+        <p data-i18n="projectsText">Ideias criadas pela comunidade para demonstrar apoio de formas especiais.</p>
+      </div>
+      <div class="three-cards">
+        <article class="small-card"><span>✧</span><h3 data-i18n="projectOne">Mensagens coletivas</h3><p data-i18n="projectOneText">Uma coleção de recadinhos enviados pelos fãs.</p></article>
+        <article class="small-card"><span>♡</span><h3 data-i18n="projectTwo">Homenagens digitais</h3><p data-i18n="projectTwoText">Artes e publicações feitas com carinho.</p></article>
+        <article class="small-card"><span>✿</span><h3 data-i18n="projectThree">Ações da comunidade</h3><p data-i18n="projectThreeText">Iniciativas acessíveis, colaborativas e respeitosas.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section soft-section" id="galeria">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="galleryEyebrow">MOMENTOS ESPECIAIS</span>
+        <h2 data-i18n="galleryTitle">Galeria</h2>
+        <p data-i18n="galleryText">Um espaço para fotografias oficiais, registros de eventos e imagens compartilhadas com autorização.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-feature"><img src="assets/boom-hero.jpg" alt="Boom Tharatorn, fotografia de destaque"><figcaption data-i18n="galleryCaption">Um carinho especial ♡</figcaption></figure>
+        <div class="gallery-placeholder"><span>✿</span><p data-i18n="gallerySoon">Mais momentos serão adicionados aqui.</p></div>
+        <div class="gallery-placeholder"><span>✧</span><p data-i18n="galleryCredit">Lembre-se de incluir os créditos e respeitar as permissões de uso.</p></div>
+      </div>
+    </section>
+
+    <section class="content-section about-section" id="sobre">
+      <div class="about-heart">♡</div>
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="aboutEyebrow">SOBRE O PROJETO</span>
+        <h2 data-i18n="aboutTitle">Feito por fãs, com carinho</h2>
+        <p data-i18n="aboutText">A Little Love for Boom é uma iniciativa independente criada por fãs para reunir mensagens positivas, cartas e projetos dedicados a Boom Tharatorn. Este site não é oficial e não possui vínculo com o artista, sua equipe ou sua agência.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">♥</span><span>A Little Love for Boom</span></a>
+    <p data-i18n="footerText">Um projeto independente de fãs • Feito com carinho ♡</p>
+    <a href="#inicio" class="back-top" data-i18n="backTop">Voltar ao início ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
